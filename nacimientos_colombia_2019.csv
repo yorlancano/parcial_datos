@@ -1,0 +1,1001 @@
+ID,Fecha_Nacimiento,Sexo,Edad_Materna,Peso_Gramos,Semanas_Gestacion,Departamento,Atencion_Parto,Nacimiento_Multiple
+1,2019-01-01,Masculino,29,2496,39,Bogotá,Institucional,No
+2,2019-01-01,Femenino,19,3158,36,Tolima,Institucional,No
+3,2019-01-01,Femenino,30,2447,35,Bogotá,Domiciliario,No
+4,2019-01-02,Femenino,31,3580,35,Antioquia,Institucional,No
+5,2019-01-02,Masculino,31,3241,37,Antioquia,Institucional,No
+6,2019-01-02,Masculino,34,2471,37,Antioquia,Institucional,No
+7,2019-01-03,Masculino,33,3045,36,Bogotá,Institucional,Sí
+8,2019-01-03,Femenino,30,2823,35,Atlántico,Domiciliario,No
+9,2019-01-03,Femenino,27,3359,37,Bogotá,Domiciliario,No
+10,2019-01-04,Femenino,18,3870,38,Santander,Institucional,No
+11,2019-01-04,Masculino,30,2262,39,Bogotá,Institucional,No
+12,2019-01-05,Femenino,29,3257,36,Bogotá,Institucional,No
+13,2019-01-05,Femenino,29,3119,37,Tolima,Institucional,No
+14,2019-01-05,Masculino,20,3535,36,Bogotá,Institucional,No
+15,2019-01-06,Masculino,21,3306,37,Bolívar,Institucional,No
+16,2019-01-06,Masculino,34,2824,36,Cundinamarca,Institucional,No
+17,2019-01-06,Masculino,27,3040,39,Bogotá,Institucional,No
+18,2019-01-07,Femenino,32,2801,34,Tolima,Domiciliario,No
+19,2019-01-07,Masculino,28,3738,37,Antioquia,Institucional,No
+20,2019-01-07,Masculino,28,3210,38,Bolívar,Institucional,No
+21,2019-01-08,Femenino,33,4150,38,Bogotá,Institucional,No
+22,2019-01-08,Masculino,24,3169,42,Bolívar,Domiciliario,No
+23,2019-01-09,Masculino,28,2845,38,Bogotá,Institucional,No
+24,2019-01-09,Masculino,25,2443,35,Cundinamarca,Institucional,No
+25,2019-01-09,Masculino,25,2298,37,Atlántico,Institucional,No
+26,2019-01-10,Femenino,26,2407,34,Tolima,Institucional,No
+27,2019-01-10,Masculino,29,3333,37,Tolima,Institucional,No
+28,2019-01-10,Femenino,25,3454,36,Bolívar,Institucional,No
+29,2019-01-11,Femenino,35,2409,39,Bolívar,Institucional,No
+30,2019-01-11,Masculino,22,3647,36,Bogotá,Institucional,No
+31,2019-01-11,Femenino,26,2958,37,Antioquia,Institucional,No
+32,2019-01-12,Masculino,25,3273,36,Antioquia,Institucional,No
+33,2019-01-12,Masculino,36,4006,41,Valle del Cauca,Institucional,Sí
+34,2019-01-13,Femenino,29,3648,37,Valle del Cauca,Institucional,Sí
+35,2019-01-13,Femenino,34,3065,41,Cundinamarca,Institucional,No
+36,2019-01-13,Femenino,19,2754,39,Bogotá,Institucional,No
+37,2019-01-14,Masculino,29,2124,38,Santander,Institucional,No
+38,2019-01-14,Masculino,33,2840,38,Bogotá,Institucional,No
+39,2019-01-14,Femenino,28,3094,38,Antioquia,Institucional,No
+40,2019-01-15,Masculino,34,2706,34,Cundinamarca,Institucional,No
+41,2019-01-15,Masculino,24,3134,37,Atlántico,Domiciliario,No
+42,2019-01-15,Masculino,36,3238,39,Atlántico,Institucional,No
+43,2019-01-16,Masculino,41,3087,37,Santander,Institucional,No
+44,2019-01-16,Femenino,25,2874,35,Bogotá,Institucional,No
+45,2019-01-17,Masculino,25,3284,37,Cundinamarca,Institucional,No
+46,2019-01-17,Femenino,36,3420,41,Bogotá,Institucional,No
+47,2019-01-17,Masculino,37,2654,40,Valle del Cauca,Institucional,No
+48,2019-01-18,Femenino,24,3905,37,Valle del Cauca,Institucional,No
+49,2019-01-18,Femenino,25,3150,39,Bogotá,Institucional,No
+50,2019-01-18,Masculino,26,3209,37,Antioquia,Institucional,Sí
+51,2019-01-19,Femenino,19,3554,34,Tolima,Institucional,No
+52,2019-01-19,Femenino,22,3316,36,Tolima,Institucional,No
+53,2019-01-19,Femenino,21,3676,41,Valle del Cauca,Institucional,No
+54,2019-01-20,Femenino,23,3343,37,Bogotá,Institucional,No
+55,2019-01-20,Femenino,27,2893,37,Bogotá,Institucional,No
+56,2019-01-21,Femenino,29,3380,37,Valle del Cauca,Institucional,No
+57,2019-01-21,Masculino,37,2628,41,Tolima,Institucional,No
+58,2019-01-21,Masculino,22,3254,41,Bogotá,Institucional,No
+59,2019-01-22,Masculino,33,3183,42,Atlántico,Institucional,No
+60,2019-01-22,Masculino,26,3095,37,Bogotá,Institucional,No
+61,2019-01-22,Masculino,27,3135,38,Tolima,Institucional,No
+62,2019-01-23,Masculino,32,2259,34,Valle del Cauca,Domiciliario,No
+63,2019-01-23,Femenino,21,2925,40,Atlántico,Institucional,No
+64,2019-01-23,Masculino,30,3246,35,Antioquia,Institucional,No
+65,2019-01-24,Masculino,28,3279,38,Santander,Institucional,No
+66,2019-01-24,Femenino,30,2686,35,Bogotá,Institucional,No
+67,2019-01-25,Masculino,29,3832,36,Bogotá,Institucional,No
+68,2019-01-25,Femenino,42,2766,36,Tolima,Institucional,No
+69,2019-01-25,Masculino,24,3684,36,Tolima,Institucional,No
+70,2019-01-26,Femenino,24,3413,36,Bolívar,Institucional,No
+71,2019-01-26,Femenino,24,2876,36,Santander,Institucional,No
+72,2019-01-26,Masculino,24,4087,39,Bolívar,Institucional,No
+73,2019-01-27,Masculino,24,2603,35,Bogotá,Institucional,Sí
+74,2019-01-27,Femenino,35,3659,38,Antioquia,Institucional,No
+75,2019-01-27,Femenino,36,3700,40,Antioquia,Institucional,No
+76,2019-01-28,Femenino,24,2864,36,Santander,Institucional,No
+77,2019-01-28,Femenino,23,3896,36,Valle del Cauca,Institucional,No
+78,2019-01-29,Masculino,30,3074,37,Bogotá,Institucional,No
+79,2019-01-29,Masculino,24,3344,40,Cundinamarca,Institucional,No
+80,2019-01-29,Masculino,31,3330,38,Bolívar,Institucional,Sí
+81,2019-01-30,Femenino,29,3132,36,Valle del Cauca,Institucional,No
+82,2019-01-30,Femenino,18,3605,38,Bogotá,Institucional,No
+83,2019-01-30,Masculino,37,3596,35,Bogotá,Institucional,No
+84,2019-01-31,Masculino,38,2325,39,Antioquia,Institucional,No
+85,2019-01-31,Masculino,24,3852,38,Antioquia,Institucional,No
+86,2019-01-31,Masculino,25,2368,37,Santander,Institucional,No
+87,2019-02-01,Femenino,29,3716,36,Santander,Institucional,No
+88,2019-02-01,Femenino,30,3763,36,Santander,Institucional,No
+89,2019-02-02,Femenino,31,2654,39,Valle del Cauca,Institucional,No
+90,2019-02-02,Masculino,40,2994,40,Bolívar,Institucional,No
+91,2019-02-02,Masculino,26,2647,36,Antioquia,Institucional,No
+92,2019-02-03,Femenino,23,3092,38,Valle del Cauca,Institucional,No
+93,2019-02-03,Femenino,19,3045,33,Bolívar,Institucional,No
+94,2019-02-03,Femenino,23,3589,36,Bogotá,Domiciliario,No
+95,2019-02-04,Femenino,27,3855,37,Bogotá,Institucional,No
+96,2019-02-04,Masculino,38,3897,36,Bolívar,Institucional,No
+97,2019-02-04,Femenino,24,2918,36,Antioquia,Institucional,No
+98,2019-02-05,Masculino,29,3095,36,Santander,Institucional,No
+99,2019-02-05,Masculino,27,2358,38,Bogotá,Institucional,No
+100,2019-02-06,Masculino,35,2797,37,Santander,Institucional,No
+101,2019-02-06,Masculino,43,3682,33,Antioquia,Institucional,No
+102,2019-02-06,Femenino,24,4007,33,Bogotá,Institucional,No
+103,2019-02-07,Masculino,25,2582,36,Santander,Institucional,No
+104,2019-02-07,Masculino,34,2903,38,Antioquia,Institucional,No
+105,2019-02-07,Femenino,32,3186,32,Valle del Cauca,Institucional,No
+106,2019-02-08,Masculino,39,3340,37,Bogotá,Institucional,No
+107,2019-02-08,Masculino,31,2795,36,Bogotá,Institucional,No
+108,2019-02-08,Femenino,25,3412,40,Antioquia,Institucional,No
+109,2019-02-09,Masculino,31,2963,37,Bogotá,Domiciliario,No
+110,2019-02-09,Masculino,34,3192,38,Tolima,Institucional,No
+111,2019-02-10,Masculino,32,3473,38,Bogotá,Institucional,No
+112,2019-02-10,Masculino,31,3203,33,Valle del Cauca,Institucional,No
+113,2019-02-10,Femenino,34,2981,39,Bogotá,Institucional,No
+114,2019-02-11,Femenino,35,3145,38,Antioquia,Institucional,No
+115,2019-02-11,Femenino,36,3155,39,Tolima,Institucional,No
+116,2019-02-11,Femenino,31,3014,42,Bogotá,Institucional,No
+117,2019-02-12,Femenino,26,3070,33,Tolima,Institucional,No
+118,2019-02-12,Masculino,28,3999,41,Antioquia,Institucional,No
+119,2019-02-12,Femenino,35,3480,37,Atlántico,Institucional,No
+120,2019-02-13,Femenino,23,3052,38,Cundinamarca,Institucional,No
+121,2019-02-13,Femenino,30,3548,37,Bolívar,Institucional,No
+122,2019-02-14,Femenino,25,3033,37,Cundinamarca,Institucional,Sí
+123,2019-02-14,Masculino,28,3786,36,Cundinamarca,Institucional,No
+124,2019-02-14,Masculino,35,3384,38,Bogotá,Institucional,No
+125,2019-02-15,Masculino,29,3146,34,Bogotá,Institucional,No
+126,2019-02-15,Masculino,28,3423,39,Tolima,Institucional,No
+127,2019-02-15,Femenino,19,2414,37,Antioquia,Domiciliario,No
+128,2019-02-16,Femenino,32,2636,35,Valle del Cauca,Institucional,No
+129,2019-02-16,Masculino,31,2603,37,Atlántico,Institucional,No
+130,2019-02-17,Femenino,40,3271,40,Antioquia,Institucional,No
+131,2019-02-17,Masculino,26,4066,36,Tolima,Institucional,No
+132,2019-02-17,Masculino,29,4315,38,Atlántico,Domiciliario,No
+133,2019-02-18,Masculino,29,3519,36,Cundinamarca,Institucional,No
+134,2019-02-18,Masculino,37,3450,39,Bolívar,Institucional,No
+135,2019-02-18,Femenino,27,2299,39,Bogotá,Institucional,No
+136,2019-02-19,Masculino,29,2928,41,Antioquia,Institucional,No
+137,2019-02-19,Femenino,31,2806,37,Valle del Cauca,Institucional,No
+138,2019-02-19,Femenino,29,2889,39,Antioquia,Institucional,No
+139,2019-02-20,Masculino,25,3115,38,Atlántico,Institucional,No
+140,2019-02-20,Femenino,29,2963,40,Tolima,Institucional,No
+141,2019-02-21,Femenino,34,2210,36,Valle del Cauca,Institucional,No
+142,2019-02-21,Masculino,21,3573,39,Antioquia,Institucional,No
+143,2019-02-21,Masculino,28,2663,37,Tolima,Institucional,No
+144,2019-02-22,Masculino,23,3319,37,Valle del Cauca,Domiciliario,No
+145,2019-02-22,Masculino,35,4237,38,Valle del Cauca,Institucional,No
+146,2019-02-22,Masculino,18,2740,38,Valle del Cauca,Institucional,No
+147,2019-02-23,Femenino,24,1934,37,Tolima,Institucional,No
+148,2019-02-23,Masculino,30,3056,38,Cundinamarca,Institucional,No
+149,2019-02-23,Masculino,37,3750,41,Atlántico,Institucional,No
+150,2019-02-24,Masculino,27,4179,39,Bolívar,Institucional,No
+151,2019-02-24,Femenino,24,2585,39,Antioquia,Institucional,No
+152,2019-02-25,Masculino,39,3448,37,Valle del Cauca,Institucional,No
+153,2019-02-25,Masculino,19,2967,36,Bolívar,Institucional,No
+154,2019-02-25,Masculino,14,3147,39,Valle del Cauca,Institucional,No
+155,2019-02-26,Femenino,30,4500,39,Atlántico,Domiciliario,No
+156,2019-02-26,Masculino,24,2448,40,Tolima,Institucional,No
+157,2019-02-26,Femenino,21,3326,36,Santander,Institucional,No
+158,2019-02-27,Femenino,32,3433,37,Atlántico,Institucional,No
+159,2019-02-27,Masculino,29,3742,34,Bolívar,Institucional,No
+160,2019-02-27,Femenino,24,3248,37,Bolívar,Institucional,No
+161,2019-02-28,Masculino,20,3354,39,Valle del Cauca,Institucional,No
+162,2019-02-28,Femenino,33,3004,37,Bogotá,Institucional,No
+163,2019-03-01,Femenino,31,3334,39,Valle del Cauca,Institucional,No
+164,2019-03-01,Femenino,27,3028,37,Santander,Institucional,No
+165,2019-03-01,Masculino,39,3510,38,Valle del Cauca,Institucional,No
+166,2019-03-02,Femenino,21,3015,35,Atlántico,Institucional,No
+167,2019-03-02,Masculino,18,3388,38,Valle del Cauca,Institucional,No
+168,2019-03-02,Masculino,23,3185,32,Santander,Institucional,No
+169,2019-03-03,Masculino,27,3763,37,Bogotá,Institucional,No
+170,2019-03-03,Femenino,29,3174,34,Atlántico,Institucional,Sí
+171,2019-03-03,Femenino,26,2313,40,Cundinamarca,Institucional,No
+172,2019-03-04,Masculino,30,3830,39,Antioquia,Institucional,No
+173,2019-03-04,Femenino,20,2747,38,Antioquia,Institucional,Sí
+174,2019-03-05,Masculino,36,2873,41,Atlántico,Institucional,No
+175,2019-03-05,Femenino,27,2902,36,Valle del Cauca,Institucional,No
+176,2019-03-05,Masculino,34,3887,41,Antioquia,Institucional,No
+177,2019-03-06,Femenino,30,2132,39,Tolima,Institucional,No
+178,2019-03-06,Masculino,30,4500,37,Atlántico,Institucional,No
+179,2019-03-06,Femenino,31,3728,40,Tolima,Institucional,No
+180,2019-03-07,Masculino,30,3311,35,Valle del Cauca,Institucional,No
+181,2019-03-07,Masculino,31,3172,36,Valle del Cauca,Institucional,No
+182,2019-03-07,Masculino,35,3342,36,Bolívar,Institucional,No
+183,2019-03-08,Femenino,29,3460,36,Cundinamarca,Institucional,No
+184,2019-03-08,Femenino,32,3522,35,Atlántico,Institucional,No
+185,2019-03-09,Masculino,27,3477,40,Antioquia,Institucional,No
+186,2019-03-09,Femenino,36,3244,37,Valle del Cauca,Domiciliario,No
+187,2019-03-09,Femenino,23,3101,38,Bogotá,Institucional,No
+188,2019-03-10,Femenino,38,3124,36,Antioquia,Institucional,No
+189,2019-03-10,Femenino,27,3102,34,Bogotá,Institucional,No
+190,2019-03-10,Masculino,19,3766,38,Bogotá,Institucional,No
+191,2019-03-11,Masculino,28,3496,34,Tolima,Institucional,No
+192,2019-03-11,Femenino,23,1729,37,Antioquia,Institucional,No
+193,2019-03-11,Femenino,33,3527,35,Santander,Domiciliario,No
+194,2019-03-12,Femenino,24,3297,41,Bolívar,Institucional,No
+195,2019-03-12,Masculino,25,3190,39,Cundinamarca,Institucional,No
+196,2019-03-13,Masculino,16,3005,38,Bogotá,Institucional,No
+197,2019-03-13,Femenino,25,3762,40,Atlántico,Institucional,No
+198,2019-03-13,Femenino,13,3673,36,Santander,Institucional,No
+199,2019-03-14,Femenino,18,2813,39,Atlántico,Institucional,No
+200,2019-03-14,Femenino,32,3403,38,Atlántico,Institucional,No
+201,2019-03-14,Femenino,32,2714,38,Tolima,Institucional,No
+202,2019-03-15,Masculino,30,2510,40,Cundinamarca,Institucional,No
+203,2019-03-15,Masculino,22,2886,39,Antioquia,Institucional,No
+204,2019-03-15,Femenino,27,3631,38,Santander,Institucional,No
+205,2019-03-16,Femenino,27,3676,34,Bogotá,Institucional,No
+206,2019-03-16,Masculino,21,3456,36,Bolívar,Institucional,No
+207,2019-03-17,Masculino,37,3562,37,Bogotá,Institucional,No
+208,2019-03-17,Femenino,33,3458,38,Antioquia,Institucional,No
+209,2019-03-17,Masculino,26,2879,35,Bolívar,Institucional,No
+210,2019-03-18,Masculino,28,3415,42,Cundinamarca,Institucional,No
+211,2019-03-18,Femenino,29,3600,41,Valle del Cauca,Institucional,No
+212,2019-03-18,Femenino,15,3577,39,Valle del Cauca,Institucional,No
+213,2019-03-19,Femenino,26,3794,38,Bolívar,Institucional,No
+214,2019-03-19,Masculino,23,3554,37,Antioquia,Institucional,No
+215,2019-03-19,Femenino,21,3375,36,Bolívar,Institucional,No
+216,2019-03-20,Masculino,26,3735,38,Bogotá,Domiciliario,No
+217,2019-03-20,Masculino,38,3186,38,Atlántico,Institucional,No
+218,2019-03-21,Femenino,31,2759,35,Bolívar,Institucional,No
+219,2019-03-21,Femenino,24,3118,38,Bogotá,Institucional,No
+220,2019-03-21,Femenino,31,2827,37,Valle del Cauca,Institucional,No
+221,2019-03-22,Femenino,36,2862,34,Bogotá,Institucional,No
+222,2019-03-22,Femenino,33,3127,36,Atlántico,Institucional,No
+223,2019-03-22,Masculino,28,2803,37,Cundinamarca,Domiciliario,No
+224,2019-03-23,Masculino,24,3046,41,Santander,Institucional,No
+225,2019-03-23,Masculino,32,2253,39,Bogotá,Institucional,No
+226,2019-03-23,Masculino,30,3306,35,Antioquia,Institucional,No
+227,2019-03-24,Femenino,33,3200,38,Bogotá,Institucional,No
+228,2019-03-24,Masculino,31,2791,34,Antioquia,Institucional,No
+229,2019-03-25,Femenino,34,3529,40,Cundinamarca,Institucional,No
+230,2019-03-25,Femenino,24,3668,37,Bolívar,Institucional,No
+231,2019-03-25,Femenino,35,2396,37,Santander,Institucional,No
+232,2019-03-26,Masculino,29,2818,40,Valle del Cauca,Institucional,No
+233,2019-03-26,Femenino,40,2815,35,Tolima,Institucional,Sí
+234,2019-03-26,Masculino,23,2730,35,Atlántico,Institucional,No
+235,2019-03-27,Masculino,38,3614,36,Tolima,Institucional,No
+236,2019-03-27,Femenino,29,3103,40,Cundinamarca,Institucional,No
+237,2019-03-27,Masculino,24,3067,34,Antioquia,Institucional,No
+238,2019-03-28,Masculino,25,2198,32,Bogotá,Institucional,Sí
+239,2019-03-28,Femenino,26,3517,37,Atlántico,Institucional,No
+240,2019-03-29,Masculino,30,2580,39,Bogotá,Institucional,No
+241,2019-03-29,Femenino,31,3229,40,Antioquia,Institucional,No
+242,2019-03-29,Femenino,24,3338,37,Cundinamarca,Institucional,No
+243,2019-03-30,Femenino,27,3880,37,Cundinamarca,Institucional,No
+244,2019-03-30,Masculino,40,2545,40,Santander,Institucional,No
+245,2019-03-30,Masculino,38,1690,34,Bogotá,Institucional,No
+246,2019-03-31,Femenino,30,3291,37,Valle del Cauca,Institucional,No
+247,2019-03-31,Masculino,28,4100,38,Santander,Institucional,No
+248,2019-03-31,Femenino,28,3819,38,Tolima,Institucional,No
+249,2019-04-01,Femenino,31,3304,36,Atlántico,Institucional,No
+250,2019-04-01,Femenino,21,2954,38,Tolima,Institucional,No
+251,2019-04-02,Masculino,26,3603,33,Atlántico,Institucional,No
+252,2019-04-02,Masculino,17,2713,36,Cundinamarca,Institucional,No
+253,2019-04-02,Femenino,30,3438,38,Bogotá,Institucional,No
+254,2019-04-03,Masculino,31,3452,36,Santander,Institucional,No
+255,2019-04-03,Masculino,25,3730,38,Santander,Institucional,No
+256,2019-04-03,Femenino,37,4500,38,Santander,Institucional,No
+257,2019-04-04,Femenino,20,3396,37,Valle del Cauca,Institucional,No
+258,2019-04-04,Femenino,19,2945,38,Cundinamarca,Institucional,No
+259,2019-04-05,Femenino,29,3187,36,Antioquia,Institucional,No
+260,2019-04-05,Masculino,34,2315,37,Cundinamarca,Institucional,No
+261,2019-04-05,Femenino,38,2852,39,Bogotá,Institucional,No
+262,2019-04-06,Femenino,25,2995,38,Bolívar,Domiciliario,No
+263,2019-04-06,Masculino,34,2937,36,Bogotá,Institucional,No
+264,2019-04-06,Femenino,27,3276,38,Bogotá,Institucional,No
+265,2019-04-07,Femenino,26,2788,39,Valle del Cauca,Institucional,No
+266,2019-04-07,Femenino,33,3760,33,Santander,Institucional,No
+267,2019-04-07,Femenino,31,3200,40,Valle del Cauca,Institucional,No
+268,2019-04-08,Femenino,18,3195,37,Antioquia,Institucional,No
+269,2019-04-08,Masculino,36,3036,38,Cundinamarca,Institucional,No
+270,2019-04-09,Masculino,36,3277,40,Antioquia,Institucional,No
+271,2019-04-09,Femenino,24,3612,35,Tolima,Institucional,No
+272,2019-04-09,Femenino,30,2766,36,Tolima,Institucional,No
+273,2019-04-10,Femenino,30,2870,37,Cundinamarca,Institucional,No
+274,2019-04-10,Femenino,29,3048,36,Antioquia,Institucional,No
+275,2019-04-10,Femenino,24,2527,41,Atlántico,Institucional,No
+276,2019-04-11,Masculino,23,2790,36,Bogotá,Institucional,No
+277,2019-04-11,Femenino,27,2961,36,Valle del Cauca,Institucional,No
+278,2019-04-11,Femenino,35,3637,38,Antioquia,Institucional,No
+279,2019-04-12,Femenino,31,3331,35,Tolima,Institucional,No
+280,2019-04-12,Femenino,25,3296,37,Bogotá,Institucional,No
+281,2019-04-13,Femenino,32,3625,38,Cundinamarca,Institucional,No
+282,2019-04-13,Masculino,13,3131,37,Atlántico,Institucional,No
+283,2019-04-13,Masculino,34,3395,37,Valle del Cauca,Institucional,No
+284,2019-04-14,Masculino,17,3148,36,Bogotá,Institucional,No
+285,2019-04-14,Femenino,25,3332,34,Tolima,Institucional,No
+286,2019-04-14,Masculino,21,2908,38,Cundinamarca,Institucional,No
+287,2019-04-15,Masculino,20,1980,41,Santander,Institucional,No
+288,2019-04-15,Femenino,34,3132,38,Antioquia,Institucional,No
+289,2019-04-15,Masculino,25,3911,38,Valle del Cauca,Institucional,No
+290,2019-04-16,Femenino,30,3663,39,Valle del Cauca,Institucional,No
+291,2019-04-16,Masculino,27,3682,35,Bogotá,Institucional,No
+292,2019-04-17,Masculino,30,3818,41,Bogotá,Domiciliario,No
+293,2019-04-17,Femenino,28,3244,38,Bolívar,Institucional,No
+294,2019-04-17,Masculino,20,3298,41,Antioquia,Institucional,No
+295,2019-04-18,Masculino,33,2891,36,Bogotá,Institucional,No
+296,2019-04-18,Femenino,25,3041,41,Cundinamarca,Institucional,No
+297,2019-04-18,Femenino,18,3507,39,Atlántico,Institucional,No
+298,2019-04-19,Masculino,25,3801,39,Bogotá,Institucional,No
+299,2019-04-19,Femenino,37,3130,38,Cundinamarca,Institucional,No
+300,2019-04-19,Masculino,33,2974,37,Bogotá,Institucional,No
+301,2019-04-20,Masculino,25,3200,40,Bogotá,Institucional,No
+302,2019-04-20,Femenino,25,3500,38,Bogotá,Institucional,No
+303,2019-04-21,Femenino,26,2478,34,Bolívar,Institucional,No
+304,2019-04-21,Femenino,40,2051,35,Bogotá,Institucional,No
+305,2019-04-21,Femenino,30,2924,37,Bogotá,Institucional,No
+306,2019-04-22,Femenino,30,2589,38,Valle del Cauca,Institucional,No
+307,2019-04-22,Femenino,34,2945,37,Bolívar,Institucional,No
+308,2019-04-22,Masculino,29,3126,40,Antioquia,Institucional,No
+309,2019-04-23,Femenino,26,2973,34,Valle del Cauca,Institucional,No
+310,2019-04-23,Masculino,26,3926,38,Bogotá,Institucional,No
+311,2019-04-23,Masculino,27,3363,34,Valle del Cauca,Institucional,No
+312,2019-04-24,Masculino,27,3350,39,Cundinamarca,Institucional,No
+313,2019-04-24,Masculino,32,3511,37,Cundinamarca,Institucional,Sí
+314,2019-04-25,Femenino,28,2630,38,Antioquia,Institucional,No
+315,2019-04-25,Femenino,32,3719,36,Antioquia,Institucional,No
+316,2019-04-25,Femenino,27,3162,40,Bogotá,Institucional,No
+317,2019-04-26,Masculino,28,3535,40,Valle del Cauca,Institucional,No
+318,2019-04-26,Masculino,16,2664,39,Bogotá,Institucional,No
+319,2019-04-26,Masculino,33,2423,37,Atlántico,Institucional,No
+320,2019-04-27,Masculino,30,3608,39,Tolima,Institucional,No
+321,2019-04-27,Femenino,33,3388,36,Tolima,Domiciliario,No
+322,2019-04-27,Femenino,13,2748,39,Bolívar,Institucional,No
+323,2019-04-28,Femenino,40,2765,41,Santander,Institucional,No
+324,2019-04-28,Masculino,27,3762,40,Atlántico,Institucional,No
+325,2019-04-29,Femenino,34,2605,36,Antioquia,Institucional,No
+326,2019-04-29,Femenino,21,4021,38,Santander,Institucional,No
+327,2019-04-29,Femenino,31,2749,35,Valle del Cauca,Institucional,No
+328,2019-04-30,Femenino,21,3519,39,Valle del Cauca,Domiciliario,No
+329,2019-04-30,Masculino,24,3035,38,Atlántico,Institucional,No
+330,2019-04-30,Masculino,39,3501,34,Antioquia,Institucional,No
+331,2019-05-01,Masculino,26,2927,35,Antioquia,Institucional,No
+332,2019-05-01,Femenino,29,3118,37,Tolima,Institucional,No
+333,2019-05-01,Masculino,33,3220,37,Bogotá,Institucional,No
+334,2019-05-02,Masculino,30,2698,35,Valle del Cauca,Domiciliario,No
+335,2019-05-02,Masculino,28,3570,38,Tolima,Institucional,No
+336,2019-05-03,Masculino,30,2943,38,Santander,Institucional,No
+337,2019-05-03,Femenino,42,3085,37,Cundinamarca,Institucional,No
+338,2019-05-03,Femenino,27,2702,36,Antioquia,Institucional,No
+339,2019-05-04,Masculino,29,1918,40,Antioquia,Institucional,No
+340,2019-05-04,Masculino,34,3104,41,Bolívar,Institucional,No
+341,2019-05-04,Masculino,34,4406,37,Cundinamarca,Institucional,No
+342,2019-05-05,Masculino,35,3592,36,Cundinamarca,Institucional,No
+343,2019-05-05,Masculino,31,3190,38,Bogotá,Institucional,No
+344,2019-05-05,Masculino,21,3068,37,Bogotá,Institucional,No
+345,2019-05-06,Masculino,37,3211,37,Tolima,Institucional,No
+346,2019-05-06,Femenino,21,3473,39,Valle del Cauca,Institucional,No
+347,2019-05-07,Femenino,29,2609,34,Santander,Institucional,No
+348,2019-05-07,Masculino,23,3757,40,Bogotá,Institucional,No
+349,2019-05-07,Masculino,27,3557,38,Santander,Institucional,No
+350,2019-05-08,Femenino,29,3559,37,Tolima,Institucional,No
+351,2019-05-08,Masculino,29,3419,37,Cundinamarca,Institucional,No
+352,2019-05-08,Femenino,30,3209,37,Bogotá,Institucional,No
+353,2019-05-09,Femenino,37,3536,34,Cundinamarca,Institucional,No
+354,2019-05-09,Masculino,30,3495,40,Atlántico,Institucional,No
+355,2019-05-09,Masculino,26,3022,38,Valle del Cauca,Institucional,No
+356,2019-05-10,Femenino,33,2913,38,Bolívar,Institucional,No
+357,2019-05-10,Masculino,35,3250,39,Santander,Institucional,No
+358,2019-05-11,Femenino,20,3974,35,Bolívar,Institucional,No
+359,2019-05-11,Femenino,31,2580,38,Santander,Institucional,No
+360,2019-05-11,Femenino,32,2466,37,Bogotá,Institucional,No
+361,2019-05-12,Masculino,26,3282,39,Antioquia,Institucional,No
+362,2019-05-12,Femenino,36,3225,33,Antioquia,Institucional,No
+363,2019-05-12,Masculino,27,3286,37,Tolima,Institucional,Sí
+364,2019-05-13,Femenino,28,3321,36,Atlántico,Institucional,No
+365,2019-05-13,Femenino,26,3088,38,Santander,Institucional,No
+366,2019-05-13,Masculino,28,3944,38,Antioquia,Institucional,No
+367,2019-05-14,Femenino,21,2399,36,Bogotá,Institucional,No
+368,2019-05-14,Femenino,19,2785,36,Atlántico,Institucional,No
+369,2019-05-15,Masculino,37,3148,37,Valle del Cauca,Institucional,No
+370,2019-05-15,Masculino,22,2378,36,Antioquia,Institucional,No
+371,2019-05-15,Masculino,22,3112,39,Santander,Institucional,No
+372,2019-05-16,Masculino,15,4030,37,Bogotá,Institucional,No
+373,2019-05-16,Masculino,24,3210,32,Antioquia,Institucional,No
+374,2019-05-16,Femenino,20,3315,37,Valle del Cauca,Institucional,No
+375,2019-05-17,Masculino,37,2569,35,Bogotá,Institucional,No
+376,2019-05-17,Masculino,34,2891,34,Tolima,Institucional,No
+377,2019-05-18,Femenino,23,3012,35,Antioquia,Institucional,No
+378,2019-05-18,Masculino,41,3041,38,Bogotá,Domiciliario,No
+379,2019-05-18,Femenino,33,3840,40,Antioquia,Institucional,No
+380,2019-05-19,Masculino,26,3478,38,Atlántico,Institucional,No
+381,2019-05-19,Masculino,13,2644,36,Valle del Cauca,Institucional,No
+382,2019-05-19,Femenino,41,3323,38,Cundinamarca,Institucional,No
+383,2019-05-20,Femenino,19,3449,37,Bogotá,Institucional,No
+384,2019-05-20,Femenino,18,3770,36,Bogotá,Institucional,No
+385,2019-05-20,Femenino,34,3990,35,Valle del Cauca,Institucional,No
+386,2019-05-21,Femenino,42,2692,34,Bolívar,Institucional,No
+387,2019-05-21,Masculino,36,2794,37,Bolívar,Institucional,Sí
+388,2019-05-22,Masculino,31,2571,38,Bogotá,Institucional,No
+389,2019-05-22,Femenino,31,3082,37,Cundinamarca,Institucional,No
+390,2019-05-22,Femenino,33,3433,37,Tolima,Institucional,No
+391,2019-05-23,Femenino,32,3693,36,Valle del Cauca,Institucional,No
+392,2019-05-23,Masculino,29,3162,39,Bolívar,Institucional,No
+393,2019-05-23,Masculino,28,3040,35,Bogotá,Institucional,No
+394,2019-05-24,Femenino,27,3275,39,Tolima,Domiciliario,No
+395,2019-05-24,Masculino,23,2782,35,Atlántico,Institucional,No
+396,2019-05-24,Femenino,26,4244,36,Tolima,Institucional,No
+397,2019-05-25,Femenino,17,2396,35,Santander,Institucional,No
+398,2019-05-25,Masculino,27,3292,36,Valle del Cauca,Institucional,No
+399,2019-05-26,Femenino,22,4211,39,Tolima,Institucional,No
+400,2019-05-26,Femenino,21,3203,39,Antioquia,Institucional,No
+401,2019-05-26,Masculino,29,3104,39,Antioquia,Institucional,No
+402,2019-05-27,Femenino,36,3021,39,Atlántico,Institucional,No
+403,2019-05-27,Masculino,33,3109,35,Atlántico,Institucional,No
+404,2019-05-27,Femenino,18,3886,37,Tolima,Institucional,No
+405,2019-05-28,Masculino,22,2094,36,Antioquia,Institucional,No
+406,2019-05-28,Femenino,33,3966,40,Atlántico,Institucional,No
+407,2019-05-28,Masculino,22,2488,35,Atlántico,Institucional,No
+408,2019-05-29,Masculino,26,3066,39,Bogotá,Institucional,No
+409,2019-05-29,Femenino,31,2985,39,Valle del Cauca,Institucional,No
+410,2019-05-30,Masculino,22,3494,41,Antioquia,Institucional,No
+411,2019-05-30,Masculino,28,2400,37,Antioquia,Institucional,No
+412,2019-05-30,Femenino,19,3431,39,Tolima,Institucional,No
+413,2019-05-31,Femenino,24,4212,42,Santander,Institucional,No
+414,2019-05-31,Femenino,29,2518,36,Atlántico,Institucional,No
+415,2019-05-31,Femenino,18,3294,34,Tolima,Institucional,No
+416,2019-06-01,Masculino,30,2869,34,Valle del Cauca,Institucional,No
+417,2019-06-01,Masculino,27,3412,39,Bolívar,Institucional,No
+418,2019-06-01,Masculino,31,3209,34,Valle del Cauca,Institucional,No
+419,2019-06-02,Femenino,29,2879,37,Bolívar,Institucional,No
+420,2019-06-02,Femenino,36,3443,38,Bogotá,Institucional,No
+421,2019-06-03,Femenino,28,4102,38,Tolima,Institucional,No
+422,2019-06-03,Femenino,25,3104,38,Antioquia,Institucional,No
+423,2019-06-03,Masculino,28,3559,38,Antioquia,Institucional,No
+424,2019-06-04,Masculino,31,2553,40,Atlántico,Institucional,No
+425,2019-06-04,Masculino,28,2721,36,Valle del Cauca,Institucional,No
+426,2019-06-04,Femenino,28,3436,36,Santander,Institucional,No
+427,2019-06-05,Masculino,23,3942,36,Valle del Cauca,Institucional,No
+428,2019-06-05,Femenino,24,3377,39,Atlántico,Institucional,No
+429,2019-06-05,Masculino,19,3043,39,Antioquia,Institucional,No
+430,2019-06-06,Masculino,38,3199,38,Bogotá,Institucional,No
+431,2019-06-06,Masculino,20,2574,40,Antioquia,Institucional,No
+432,2019-06-07,Femenino,23,3502,35,Valle del Cauca,Institucional,No
+433,2019-06-07,Femenino,23,3641,41,Bogotá,Institucional,No
+434,2019-06-07,Masculino,33,2973,41,Valle del Cauca,Institucional,No
+435,2019-06-08,Masculino,26,2964,39,Valle del Cauca,Institucional,No
+436,2019-06-08,Femenino,35,3332,41,Bogotá,Institucional,Sí
+437,2019-06-08,Masculino,23,2981,34,Cundinamarca,Institucional,No
+438,2019-06-09,Femenino,29,3166,36,Bolívar,Domiciliario,No
+439,2019-06-09,Femenino,22,4249,36,Bogotá,Institucional,No
+440,2019-06-09,Masculino,40,3076,39,Cundinamarca,Institucional,No
+441,2019-06-10,Masculino,20,3020,35,Santander,Institucional,No
+442,2019-06-10,Femenino,29,2876,39,Valle del Cauca,Institucional,No
+443,2019-06-11,Masculino,31,3572,40,Atlántico,Institucional,No
+444,2019-06-11,Masculino,30,3109,39,Valle del Cauca,Institucional,No
+445,2019-06-11,Femenino,26,2875,38,Cundinamarca,Institucional,No
+446,2019-06-12,Femenino,27,3860,36,Bogotá,Institucional,No
+447,2019-06-12,Femenino,28,3909,36,Santander,Institucional,No
+448,2019-06-12,Femenino,27,2899,40,Santander,Institucional,No
+449,2019-06-13,Masculino,33,2266,39,Bogotá,Institucional,No
+450,2019-06-13,Masculino,41,3703,37,Valle del Cauca,Institucional,No
+451,2019-06-13,Femenino,24,2857,37,Tolima,Institucional,No
+452,2019-06-14,Femenino,19,3595,33,Valle del Cauca,Institucional,No
+453,2019-06-14,Masculino,27,2214,35,Cundinamarca,Institucional,No
+454,2019-06-15,Femenino,43,3646,41,Tolima,Institucional,No
+455,2019-06-15,Masculino,23,2594,35,Atlántico,Institucional,No
+456,2019-06-15,Masculino,37,3565,38,Cundinamarca,Institucional,No
+457,2019-06-16,Masculino,38,3207,40,Atlántico,Institucional,No
+458,2019-06-16,Masculino,24,2723,35,Bolívar,Institucional,No
+459,2019-06-16,Masculino,31,2996,38,Valle del Cauca,Institucional,No
+460,2019-06-17,Masculino,37,3543,39,Valle del Cauca,Institucional,No
+461,2019-06-17,Masculino,25,3252,38,Valle del Cauca,Institucional,No
+462,2019-06-17,Femenino,26,3492,42,Tolima,Institucional,No
+463,2019-06-18,Femenino,24,4188,34,Santander,Institucional,No
+464,2019-06-18,Femenino,21,2417,40,Bogotá,Institucional,No
+465,2019-06-19,Femenino,24,4008,37,Bolívar,Institucional,No
+466,2019-06-19,Masculino,20,3252,39,Valle del Cauca,Institucional,No
+467,2019-06-19,Masculino,28,2750,38,Bogotá,Institucional,No
+468,2019-06-20,Femenino,23,2534,36,Cundinamarca,Institucional,No
+469,2019-06-20,Masculino,29,3105,38,Valle del Cauca,Institucional,No
+470,2019-06-20,Femenino,18,3660,34,Bolívar,Institucional,No
+471,2019-06-21,Masculino,29,3136,39,Antioquia,Institucional,No
+472,2019-06-21,Femenino,33,3955,38,Bolívar,Institucional,No
+473,2019-06-21,Masculino,16,2474,39,Cundinamarca,Institucional,No
+474,2019-06-22,Femenino,30,3193,40,Bogotá,Domiciliario,No
+475,2019-06-22,Femenino,35,2573,38,Tolima,Institucional,No
+476,2019-06-23,Femenino,20,3381,38,Cundinamarca,Institucional,No
+477,2019-06-23,Masculino,38,3643,36,Antioquia,Domiciliario,No
+478,2019-06-23,Femenino,30,2989,36,Valle del Cauca,Institucional,No
+479,2019-06-24,Femenino,23,1897,40,Bolívar,Institucional,No
+480,2019-06-24,Femenino,27,3299,40,Antioquia,Institucional,No
+481,2019-06-24,Femenino,31,3418,37,Bogotá,Institucional,No
+482,2019-06-25,Femenino,28,3402,38,Bogotá,Institucional,Sí
+483,2019-06-25,Masculino,31,3817,36,Antioquia,Institucional,No
+484,2019-06-25,Femenino,22,2664,40,Atlántico,Institucional,No
+485,2019-06-26,Femenino,29,3540,39,Valle del Cauca,Institucional,No
+486,2019-06-26,Femenino,19,3796,41,Antioquia,Institucional,No
+487,2019-06-27,Masculino,27,2310,36,Bogotá,Institucional,No
+488,2019-06-27,Masculino,22,3359,37,Antioquia,Institucional,No
+489,2019-06-27,Femenino,23,2947,38,Tolima,Institucional,No
+490,2019-06-28,Femenino,35,3159,39,Antioquia,Institucional,No
+491,2019-06-28,Masculino,34,3373,37,Tolima,Institucional,No
+492,2019-06-28,Femenino,31,2956,36,Valle del Cauca,Institucional,No
+493,2019-06-29,Masculino,21,2862,39,Bogotá,Institucional,No
+494,2019-06-29,Masculino,26,3217,39,Bolívar,Institucional,No
+495,2019-06-29,Masculino,35,2656,36,Valle del Cauca,Institucional,No
+496,2019-06-30,Masculino,28,2657,40,Atlántico,Institucional,No
+497,2019-06-30,Femenino,41,3539,40,Tolima,Institucional,No
+498,2019-07-01,Masculino,30,2625,38,Bogotá,Institucional,No
+499,2019-07-01,Femenino,29,3533,38,Bogotá,Domiciliario,No
+500,2019-07-01,Femenino,26,3431,39,Atlántico,Institucional,No
+501,2019-07-02,Femenino,28,2337,36,Antioquia,Institucional,No
+502,2019-07-02,Femenino,27,2861,38,Bogotá,Institucional,No
+503,2019-07-02,Masculino,32,3797,33,Bogotá,Domiciliario,No
+504,2019-07-03,Femenino,33,2709,39,Bogotá,Institucional,No
+505,2019-07-03,Femenino,23,2967,34,Atlántico,Institucional,No
+506,2019-07-04,Masculino,20,3431,41,Bogotá,Institucional,Sí
+507,2019-07-04,Femenino,16,3591,37,Valle del Cauca,Institucional,No
+508,2019-07-04,Femenino,31,3074,37,Santander,Institucional,No
+509,2019-07-05,Femenino,21,2901,36,Valle del Cauca,Institucional,No
+510,2019-07-05,Femenino,15,3911,37,Bogotá,Institucional,No
+511,2019-07-05,Femenino,30,4069,40,Atlántico,Institucional,No
+512,2019-07-06,Masculino,42,3689,33,Bogotá,Institucional,No
+513,2019-07-06,Femenino,27,3242,40,Atlántico,Institucional,No
+514,2019-07-06,Femenino,33,2795,38,Bolívar,Institucional,No
+515,2019-07-07,Masculino,28,2784,35,Valle del Cauca,Institucional,No
+516,2019-07-07,Masculino,27,3461,35,Cundinamarca,Institucional,No
+517,2019-07-08,Masculino,33,3409,41,Valle del Cauca,Institucional,No
+518,2019-07-08,Femenino,26,3900,36,Valle del Cauca,Institucional,No
+519,2019-07-08,Femenino,29,3525,35,Bolívar,Institucional,No
+520,2019-07-09,Masculino,29,2448,40,Bolívar,Institucional,No
+521,2019-07-09,Femenino,23,3725,38,Antioquia,Institucional,Sí
+522,2019-07-09,Masculino,33,2700,36,Santander,Institucional,No
+523,2019-07-10,Femenino,26,3008,38,Tolima,Institucional,No
+524,2019-07-10,Femenino,23,3325,35,Tolima,Institucional,No
+525,2019-07-10,Femenino,31,4197,40,Cundinamarca,Institucional,No
+526,2019-07-11,Masculino,22,4500,40,Valle del Cauca,Institucional,Sí
+527,2019-07-11,Masculino,28,3503,39,Antioquia,Institucional,No
+528,2019-07-12,Masculino,27,3108,38,Tolima,Institucional,No
+529,2019-07-12,Masculino,34,3467,41,Bogotá,Institucional,No
+530,2019-07-12,Femenino,30,3643,37,Cundinamarca,Institucional,No
+531,2019-07-13,Femenino,27,3039,35,Antioquia,Institucional,No
+532,2019-07-13,Femenino,32,4097,38,Antioquia,Institucional,No
+533,2019-07-13,Femenino,36,3315,42,Valle del Cauca,Institucional,No
+534,2019-07-14,Femenino,31,3448,35,Tolima,Institucional,No
+535,2019-07-14,Femenino,28,3532,37,Bogotá,Institucional,No
+536,2019-07-14,Femenino,20,3410,38,Cundinamarca,Institucional,No
+537,2019-07-15,Femenino,21,3619,37,Bogotá,Domiciliario,No
+538,2019-07-15,Masculino,26,2891,36,Bogotá,Institucional,No
+539,2019-07-16,Masculino,24,2920,40,Valle del Cauca,Institucional,No
+540,2019-07-16,Masculino,26,2649,42,Cundinamarca,Institucional,No
+541,2019-07-16,Femenino,28,3419,38,Antioquia,Institucional,No
+542,2019-07-17,Femenino,31,3589,36,Antioquia,Institucional,No
+543,2019-07-17,Masculino,27,3428,34,Bogotá,Institucional,No
+544,2019-07-17,Femenino,30,4037,38,Antioquia,Institucional,No
+545,2019-07-18,Femenino,28,3197,40,Tolima,Institucional,No
+546,2019-07-18,Masculino,16,3534,38,Tolima,Institucional,No
+547,2019-07-18,Masculino,22,2654,37,Antioquia,Institucional,No
+548,2019-07-19,Femenino,27,3006,36,Cundinamarca,Institucional,No
+549,2019-07-19,Femenino,20,3547,35,Tolima,Institucional,No
+550,2019-07-20,Femenino,31,3624,39,Bogotá,Institucional,No
+551,2019-07-20,Femenino,37,3053,39,Bolívar,Institucional,No
+552,2019-07-20,Femenino,35,3164,34,Tolima,Institucional,No
+553,2019-07-21,Femenino,26,2441,41,Bogotá,Institucional,No
+554,2019-07-21,Femenino,36,3021,39,Bogotá,Institucional,No
+555,2019-07-21,Femenino,28,3645,40,Tolima,Institucional,No
+556,2019-07-22,Masculino,25,3487,35,Cundinamarca,Institucional,No
+557,2019-07-22,Masculino,24,3450,35,Bogotá,Institucional,No
+558,2019-07-22,Masculino,26,3224,37,Antioquia,Domiciliario,No
+559,2019-07-23,Femenino,25,3203,39,Valle del Cauca,Institucional,No
+560,2019-07-23,Femenino,29,2869,41,Santander,Institucional,No
+561,2019-07-24,Femenino,28,3549,39,Atlántico,Institucional,No
+562,2019-07-24,Masculino,28,3410,37,Tolima,Institucional,No
+563,2019-07-24,Masculino,30,3446,35,Antioquia,Institucional,No
+564,2019-07-25,Masculino,35,2936,40,Cundinamarca,Institucional,No
+565,2019-07-25,Masculino,33,2123,36,Cundinamarca,Institucional,No
+566,2019-07-25,Femenino,19,3748,41,Valle del Cauca,Domiciliario,No
+567,2019-07-26,Masculino,13,2960,37,Bogotá,Institucional,Sí
+568,2019-07-26,Masculino,33,2768,41,Tolima,Institucional,No
+569,2019-07-26,Femenino,19,3546,39,Bolívar,Institucional,No
+570,2019-07-27,Masculino,26,3003,37,Valle del Cauca,Institucional,No
+571,2019-07-27,Femenino,20,3729,36,Santander,Institucional,No
+572,2019-07-28,Femenino,17,3508,37,Antioquia,Institucional,No
+573,2019-07-28,Masculino,31,3541,38,Cundinamarca,Institucional,No
+574,2019-07-28,Femenino,32,2517,38,Santander,Institucional,No
+575,2019-07-29,Femenino,24,3805,36,Cundinamarca,Institucional,No
+576,2019-07-29,Femenino,13,3330,37,Tolima,Institucional,No
+577,2019-07-29,Masculino,24,3015,38,Santander,Institucional,No
+578,2019-07-30,Femenino,30,3271,33,Valle del Cauca,Institucional,No
+579,2019-07-30,Masculino,19,2311,38,Atlántico,Institucional,No
+580,2019-07-30,Masculino,29,3404,36,Bogotá,Institucional,No
+581,2019-07-31,Masculino,27,2685,35,Valle del Cauca,Institucional,No
+582,2019-07-31,Femenino,31,2523,34,Antioquia,Institucional,No
+583,2019-08-01,Masculino,28,2438,34,Valle del Cauca,Institucional,No
+584,2019-08-01,Masculino,22,3756,35,Atlántico,Institucional,No
+585,2019-08-01,Femenino,35,2885,36,Valle del Cauca,Institucional,No
+586,2019-08-02,Masculino,27,3966,41,Atlántico,Institucional,No
+587,2019-08-02,Masculino,27,2932,36,Cundinamarca,Institucional,No
+588,2019-08-02,Masculino,22,2346,38,Antioquia,Institucional,No
+589,2019-08-03,Masculino,25,2641,38,Bolívar,Domiciliario,No
+590,2019-08-03,Masculino,22,3817,38,Antioquia,Institucional,No
+591,2019-08-03,Masculino,26,3122,37,Antioquia,Institucional,No
+592,2019-08-04,Femenino,38,2925,35,Cundinamarca,Institucional,No
+593,2019-08-04,Masculino,19,3280,40,Antioquia,Institucional,Sí
+594,2019-08-05,Masculino,18,3450,41,Bogotá,Institucional,No
+595,2019-08-05,Femenino,36,3758,34,Santander,Institucional,No
+596,2019-08-05,Masculino,26,3924,35,Cundinamarca,Institucional,No
+597,2019-08-06,Femenino,23,3020,37,Valle del Cauca,Institucional,No
+598,2019-08-06,Masculino,34,2536,36,Tolima,Institucional,Sí
+599,2019-08-06,Masculino,24,2993,39,Cundinamarca,Institucional,No
+600,2019-08-07,Masculino,38,3330,36,Bolívar,Institucional,No
+601,2019-08-07,Masculino,32,2718,42,Bogotá,Institucional,No
+602,2019-08-07,Masculino,25,2721,40,Cundinamarca,Institucional,No
+603,2019-08-08,Masculino,40,3371,38,Bolívar,Institucional,No
+604,2019-08-08,Masculino,24,3175,40,Cundinamarca,Institucional,No
+605,2019-08-09,Masculino,32,3216,40,Atlántico,Domiciliario,No
+606,2019-08-09,Masculino,29,2820,36,Valle del Cauca,Institucional,No
+607,2019-08-09,Masculino,35,3084,36,Bogotá,Institucional,No
+608,2019-08-10,Masculino,37,2737,38,Valle del Cauca,Institucional,No
+609,2019-08-10,Masculino,28,3645,39,Valle del Cauca,Institucional,No
+610,2019-08-10,Femenino,23,3717,38,Bolívar,Institucional,No
+611,2019-08-11,Masculino,30,2276,34,Antioquia,Institucional,No
+612,2019-08-11,Femenino,23,2735,36,Tolima,Institucional,No
+613,2019-08-11,Femenino,40,2451,37,Tolima,Institucional,No
+614,2019-08-12,Masculino,28,2874,37,Antioquia,Institucional,No
+615,2019-08-12,Femenino,25,3158,41,Antioquia,Institucional,No
+616,2019-08-13,Femenino,29,2475,35,Bolívar,Institucional,No
+617,2019-08-13,Masculino,19,2739,39,Tolima,Institucional,No
+618,2019-08-13,Masculino,22,2698,40,Valle del Cauca,Institucional,Sí
+619,2019-08-14,Femenino,35,3303,42,Antioquia,Institucional,No
+620,2019-08-14,Femenino,24,3234,37,Cundinamarca,Institucional,No
+621,2019-08-14,Masculino,21,2839,38,Santander,Institucional,No
+622,2019-08-15,Masculino,31,3288,39,Antioquia,Institucional,No
+623,2019-08-15,Masculino,35,2926,38,Atlántico,Institucional,No
+624,2019-08-15,Masculino,32,3064,37,Bogotá,Institucional,No
+625,2019-08-16,Femenino,33,4036,38,Bogotá,Institucional,No
+626,2019-08-16,Masculino,23,3870,32,Valle del Cauca,Institucional,No
+627,2019-08-17,Masculino,19,2550,39,Valle del Cauca,Institucional,No
+628,2019-08-17,Femenino,37,3614,38,Antioquia,Institucional,No
+629,2019-08-17,Masculino,26,3605,37,Valle del Cauca,Institucional,No
+630,2019-08-18,Masculino,26,2625,42,Antioquia,Institucional,No
+631,2019-08-18,Femenino,35,3609,36,Bogotá,Domiciliario,No
+632,2019-08-18,Femenino,31,3968,37,Antioquia,Institucional,No
+633,2019-08-19,Femenino,30,2638,41,Tolima,Institucional,No
+634,2019-08-19,Femenino,40,2741,36,Valle del Cauca,Institucional,No
+635,2019-08-20,Masculino,24,3708,36,Valle del Cauca,Institucional,No
+636,2019-08-20,Masculino,33,3335,37,Cundinamarca,Institucional,No
+637,2019-08-20,Femenino,28,3475,39,Tolima,Institucional,No
+638,2019-08-21,Masculino,29,3370,38,Antioquia,Institucional,No
+639,2019-08-21,Masculino,37,3395,35,Santander,Institucional,No
+640,2019-08-21,Masculino,31,2536,36,Atlántico,Institucional,No
+641,2019-08-22,Masculino,31,3723,36,Santander,Institucional,No
+642,2019-08-22,Masculino,34,3784,37,Bogotá,Institucional,No
+643,2019-08-22,Masculino,25,3085,38,Santander,Institucional,No
+644,2019-08-23,Masculino,22,3178,38,Bogotá,Institucional,No
+645,2019-08-23,Masculino,21,2434,34,Cundinamarca,Institucional,No
+646,2019-08-24,Femenino,16,3457,40,Atlántico,Institucional,No
+647,2019-08-24,Femenino,40,3486,38,Antioquia,Institucional,No
+648,2019-08-24,Femenino,21,3168,40,Bolívar,Institucional,No
+649,2019-08-25,Femenino,26,3762,38,Bogotá,Institucional,No
+650,2019-08-25,Masculino,26,3032,40,Bolívar,Institucional,No
+651,2019-08-25,Masculino,29,3482,38,Valle del Cauca,Institucional,No
+652,2019-08-26,Femenino,32,2690,40,Antioquia,Institucional,No
+653,2019-08-26,Femenino,33,3188,39,Bogotá,Institucional,No
+654,2019-08-26,Femenino,24,3112,37,Tolima,Institucional,No
+655,2019-08-27,Masculino,26,3312,42,Bogotá,Institucional,No
+656,2019-08-27,Masculino,29,3015,39,Bogotá,Institucional,No
+657,2019-08-28,Masculino,26,3134,39,Antioquia,Domiciliario,No
+658,2019-08-28,Masculino,37,3613,35,Santander,Institucional,No
+659,2019-08-28,Femenino,30,2981,35,Cundinamarca,Institucional,No
+660,2019-08-29,Femenino,32,2396,38,Bogotá,Institucional,No
+661,2019-08-29,Masculino,31,4074,38,Antioquia,Institucional,No
+662,2019-08-29,Femenino,35,3890,36,Antioquia,Domiciliario,No
+663,2019-08-30,Femenino,29,2553,38,Antioquia,Institucional,No
+664,2019-08-30,Masculino,20,3544,41,Valle del Cauca,Institucional,No
+665,2019-08-30,Masculino,30,2948,39,Atlántico,Institucional,No
+666,2019-08-31,Masculino,24,3331,35,Antioquia,Institucional,Sí
+667,2019-08-31,Masculino,24,3347,37,Valle del Cauca,Institucional,No
+668,2019-09-01,Masculino,31,3082,36,Valle del Cauca,Institucional,No
+669,2019-09-01,Masculino,35,2808,37,Tolima,Institucional,No
+670,2019-09-01,Masculino,28,2854,37,Tolima,Institucional,No
+671,2019-09-02,Masculino,29,2741,37,Bolívar,Institucional,No
+672,2019-09-02,Femenino,38,2784,35,Antioquia,Institucional,No
+673,2019-09-02,Masculino,29,3166,37,Bogotá,Institucional,No
+674,2019-09-03,Femenino,43,2842,36,Antioquia,Institucional,No
+675,2019-09-03,Masculino,31,3541,32,Antioquia,Institucional,No
+676,2019-09-03,Femenino,17,3943,42,Cundinamarca,Institucional,No
+677,2019-09-04,Masculino,32,2909,40,Atlántico,Institucional,No
+678,2019-09-04,Masculino,30,3319,37,Bolívar,Institucional,No
+679,2019-09-05,Femenino,35,3449,38,Bolívar,Institucional,No
+680,2019-09-05,Femenino,32,3436,35,Valle del Cauca,Institucional,No
+681,2019-09-05,Femenino,27,3237,41,Santander,Institucional,No
+682,2019-09-06,Masculino,20,3571,41,Antioquia,Institucional,No
+683,2019-09-06,Masculino,26,3441,38,Bogotá,Institucional,No
+684,2019-09-06,Femenino,22,2581,40,Atlántico,Domiciliario,No
+685,2019-09-07,Femenino,24,3634,38,Bogotá,Institucional,No
+686,2019-09-07,Femenino,31,3643,35,Valle del Cauca,Institucional,No
+687,2019-09-07,Femenino,38,2818,37,Antioquia,Institucional,No
+688,2019-09-08,Masculino,30,3218,38,Santander,Institucional,No
+689,2019-09-08,Femenino,20,3541,37,Atlántico,Institucional,No
+690,2019-09-09,Masculino,30,3095,37,Antioquia,Institucional,No
+691,2019-09-09,Masculino,35,3736,37,Bolívar,Institucional,No
+692,2019-09-09,Masculino,24,4381,37,Antioquia,Institucional,No
+693,2019-09-10,Masculino,27,2807,38,Valle del Cauca,Institucional,No
+694,2019-09-10,Masculino,28,2509,35,Atlántico,Institucional,No
+695,2019-09-10,Masculino,23,3351,36,Santander,Institucional,No
+696,2019-09-11,Femenino,31,3560,35,Tolima,Institucional,No
+697,2019-09-11,Masculino,27,3084,39,Antioquia,Domiciliario,No
+698,2019-09-11,Femenino,30,3926,33,Santander,Institucional,Sí
+699,2019-09-12,Masculino,22,2530,40,Santander,Institucional,No
+700,2019-09-12,Masculino,25,3546,40,Tolima,Institucional,No
+701,2019-09-13,Femenino,32,2897,37,Bogotá,Institucional,No
+702,2019-09-13,Masculino,25,4059,32,Atlántico,Institucional,No
+703,2019-09-13,Masculino,38,4196,37,Cundinamarca,Institucional,No
+704,2019-09-14,Masculino,25,2816,37,Antioquia,Institucional,No
+705,2019-09-14,Masculino,29,2925,35,Valle del Cauca,Domiciliario,No
+706,2019-09-14,Femenino,33,3629,36,Antioquia,Institucional,No
+707,2019-09-15,Masculino,19,3006,41,Cundinamarca,Institucional,No
+708,2019-09-15,Femenino,17,3177,39,Bolívar,Institucional,No
+709,2019-09-15,Masculino,18,3212,36,Cundinamarca,Institucional,No
+710,2019-09-16,Femenino,35,2240,34,Santander,Institucional,No
+711,2019-09-16,Femenino,24,3193,37,Cundinamarca,Institucional,No
+712,2019-09-17,Femenino,43,2855,37,Bogotá,Institucional,No
+713,2019-09-17,Masculino,24,2953,38,Antioquia,Institucional,No
+714,2019-09-17,Masculino,29,3921,36,Valle del Cauca,Institucional,No
+715,2019-09-18,Masculino,37,2571,39,Antioquia,Institucional,No
+716,2019-09-18,Femenino,40,3606,41,Bogotá,Institucional,No
+717,2019-09-18,Femenino,40,3060,39,Cundinamarca,Institucional,No
+718,2019-09-19,Femenino,35,3060,37,Antioquia,Institucional,No
+719,2019-09-19,Masculino,34,3595,37,Antioquia,Institucional,No
+720,2019-09-19,Femenino,31,3370,37,Valle del Cauca,Institucional,No
+721,2019-09-20,Femenino,32,3485,40,Bogotá,Institucional,No
+722,2019-09-20,Masculino,24,3684,36,Tolima,Institucional,Sí
+723,2019-09-21,Masculino,23,3034,38,Bolívar,Institucional,No
+724,2019-09-21,Femenino,27,2893,38,Atlántico,Institucional,No
+725,2019-09-21,Femenino,26,2657,36,Bogotá,Institucional,No
+726,2019-09-22,Femenino,25,2787,35,Atlántico,Institucional,No
+727,2019-09-22,Masculino,32,4500,38,Bolívar,Institucional,No
+728,2019-09-22,Femenino,33,3822,37,Atlántico,Institucional,No
+729,2019-09-23,Masculino,28,2524,39,Bogotá,Domiciliario,No
+730,2019-09-23,Masculino,36,2538,36,Santander,Institucional,No
+731,2019-09-23,Masculino,21,3440,40,Bolívar,Institucional,No
+732,2019-09-24,Femenino,26,3473,36,Cundinamarca,Institucional,No
+733,2019-09-24,Femenino,23,3474,41,Santander,Institucional,No
+734,2019-09-25,Femenino,16,3072,34,Valle del Cauca,Institucional,No
+735,2019-09-25,Masculino,27,3137,38,Cundinamarca,Institucional,No
+736,2019-09-25,Femenino,27,3363,38,Bogotá,Domiciliario,No
+737,2019-09-26,Masculino,37,3242,36,Santander,Institucional,No
+738,2019-09-26,Femenino,31,2090,38,Bogotá,Institucional,No
+739,2019-09-26,Masculino,21,3085,40,Valle del Cauca,Institucional,No
+740,2019-09-27,Masculino,39,2774,33,Antioquia,Institucional,No
+741,2019-09-27,Masculino,35,3287,39,Cundinamarca,Institucional,No
+742,2019-09-27,Masculino,31,4500,33,Bogotá,Institucional,No
+743,2019-09-28,Femenino,26,3383,36,Santander,Institucional,No
+744,2019-09-28,Masculino,22,3043,41,Atlántico,Institucional,No
+745,2019-09-29,Masculino,25,3660,36,Bogotá,Institucional,No
+746,2019-09-29,Femenino,34,3441,35,Bogotá,Institucional,No
+747,2019-09-29,Masculino,39,3410,37,Bogotá,Institucional,No
+748,2019-09-30,Femenino,37,3503,42,Bolívar,Institucional,No
+749,2019-09-30,Femenino,25,4228,34,Cundinamarca,Institucional,No
+750,2019-09-30,Femenino,21,2634,35,Valle del Cauca,Institucional,No
+751,2019-10-01,Masculino,28,3436,40,Bogotá,Institucional,No
+752,2019-10-01,Femenino,17,2736,41,Santander,Institucional,No
+753,2019-10-02,Femenino,29,3477,37,Bolívar,Domiciliario,No
+754,2019-10-02,Masculino,27,2740,35,Bolívar,Institucional,Sí
+755,2019-10-02,Masculino,25,2991,42,Santander,Institucional,No
+756,2019-10-03,Femenino,18,3052,41,Bogotá,Institucional,No
+757,2019-10-03,Femenino,31,3687,39,Bogotá,Institucional,No
+758,2019-10-03,Femenino,24,3659,36,Bogotá,Institucional,No
+759,2019-10-04,Femenino,20,2577,37,Antioquia,Institucional,No
+760,2019-10-04,Femenino,13,3227,37,Bogotá,Institucional,No
+761,2019-10-04,Masculino,27,2845,38,Antioquia,Institucional,No
+762,2019-10-05,Masculino,38,2570,40,Valle del Cauca,Institucional,No
+763,2019-10-05,Masculino,37,3091,39,Tolima,Institucional,No
+764,2019-10-06,Femenino,25,3045,35,Santander,Institucional,No
+765,2019-10-06,Masculino,24,4413,40,Bolívar,Institucional,No
+766,2019-10-06,Femenino,30,3416,38,Atlántico,Institucional,No
+767,2019-10-07,Femenino,22,2511,39,Bogotá,Institucional,No
+768,2019-10-07,Femenino,29,2917,40,Atlántico,Institucional,No
+769,2019-10-07,Masculino,32,3710,35,Antioquia,Institucional,No
+770,2019-10-08,Femenino,35,4244,37,Santander,Domiciliario,No
+771,2019-10-08,Masculino,27,2407,36,Antioquia,Institucional,No
+772,2019-10-08,Femenino,26,2260,34,Tolima,Institucional,No
+773,2019-10-09,Masculino,22,4135,38,Antioquia,Institucional,No
+774,2019-10-09,Masculino,23,3394,42,Antioquia,Institucional,No
+775,2019-10-10,Femenino,26,2765,34,Tolima,Institucional,No
+776,2019-10-10,Masculino,30,3467,37,Bogotá,Institucional,No
+777,2019-10-10,Masculino,33,1882,39,Santander,Institucional,No
+778,2019-10-11,Femenino,23,3201,38,Atlántico,Institucional,No
+779,2019-10-11,Femenino,36,3363,37,Bolívar,Institucional,No
+780,2019-10-11,Femenino,26,3662,35,Tolima,Institucional,No
+781,2019-10-12,Femenino,27,2693,38,Tolima,Institucional,No
+782,2019-10-12,Femenino,23,3242,36,Bogotá,Institucional,No
+783,2019-10-12,Masculino,13,2737,33,Bolívar,Institucional,No
+784,2019-10-13,Masculino,33,3327,40,Santander,Institucional,No
+785,2019-10-13,Masculino,32,2752,39,Santander,Institucional,No
+786,2019-10-14,Femenino,26,2995,38,Bogotá,Institucional,No
+787,2019-10-14,Femenino,28,2702,38,Santander,Institucional,No
+788,2019-10-14,Masculino,31,3525,40,Tolima,Institucional,No
+789,2019-10-15,Masculino,18,3629,38,Tolima,Institucional,No
+790,2019-10-15,Femenino,24,3082,39,Valle del Cauca,Institucional,No
+791,2019-10-15,Masculino,32,3219,37,Bogotá,Institucional,No
+792,2019-10-16,Femenino,20,2475,40,Valle del Cauca,Institucional,No
+793,2019-10-16,Masculino,29,3050,38,Bolívar,Institucional,No
+794,2019-10-16,Femenino,19,3174,38,Atlántico,Institucional,No
+795,2019-10-17,Masculino,30,4500,35,Valle del Cauca,Institucional,No
+796,2019-10-17,Femenino,27,2644,38,Bogotá,Institucional,No
+797,2019-10-18,Femenino,18,3932,36,Valle del Cauca,Institucional,No
+798,2019-10-18,Femenino,34,3698,36,Valle del Cauca,Institucional,No
+799,2019-10-18,Femenino,23,3340,36,Tolima,Institucional,No
+800,2019-10-19,Femenino,23,4079,35,Santander,Institucional,No
+801,2019-10-19,Femenino,29,3386,42,Antioquia,Institucional,No
+802,2019-10-19,Masculino,34,3394,40,Cundinamarca,Institucional,No
+803,2019-10-20,Femenino,21,3173,41,Bogotá,Institucional,No
+804,2019-10-20,Femenino,28,3811,35,Tolima,Institucional,No
+805,2019-10-20,Masculino,30,3748,38,Valle del Cauca,Institucional,No
+806,2019-10-21,Femenino,32,2887,35,Valle del Cauca,Institucional,Sí
+807,2019-10-21,Femenino,29,2540,36,Valle del Cauca,Institucional,No
+808,2019-10-22,Femenino,25,3098,36,Santander,Institucional,No
+809,2019-10-22,Masculino,23,2799,40,Santander,Institucional,Sí
+810,2019-10-22,Masculino,28,3168,37,Atlántico,Institucional,No
+811,2019-10-23,Femenino,21,3818,40,Antioquia,Institucional,No
+812,2019-10-23,Femenino,13,2971,39,Antioquia,Institucional,No
+813,2019-10-23,Masculino,30,3178,42,Bogotá,Institucional,No
+814,2019-10-24,Femenino,33,3229,35,Santander,Institucional,No
+815,2019-10-24,Femenino,13,3624,40,Bogotá,Institucional,No
+816,2019-10-24,Femenino,21,2076,40,Cundinamarca,Institucional,No
+817,2019-10-25,Femenino,31,2896,36,Bolívar,Institucional,No
+818,2019-10-25,Masculino,40,3305,40,Bolívar,Institucional,No
+819,2019-10-26,Masculino,28,3800,38,Valle del Cauca,Institucional,No
+820,2019-10-26,Masculino,23,2954,37,Valle del Cauca,Institucional,No
+821,2019-10-26,Femenino,26,2261,36,Bogotá,Institucional,No
+822,2019-10-27,Masculino,36,3509,36,Santander,Institucional,No
+823,2019-10-27,Masculino,24,2882,42,Bolívar,Institucional,No
+824,2019-10-27,Masculino,23,2605,38,Antioquia,Institucional,No
+825,2019-10-28,Femenino,25,2887,39,Valle del Cauca,Institucional,No
+826,2019-10-28,Femenino,22,3107,36,Bolívar,Institucional,No
+827,2019-10-28,Masculino,28,2897,36,Bolívar,Institucional,No
+828,2019-10-29,Masculino,37,2097,40,Antioquia,Institucional,No
+829,2019-10-29,Femenino,29,3648,35,Cundinamarca,Institucional,Sí
+830,2019-10-30,Masculino,26,3837,37,Bogotá,Institucional,No
+831,2019-10-30,Masculino,26,3525,38,Bogotá,Institucional,No
+832,2019-10-30,Masculino,18,2631,38,Tolima,Institucional,No
+833,2019-10-31,Masculino,33,3099,37,Bolívar,Institucional,No
+834,2019-10-31,Masculino,27,3196,38,Atlántico,Institucional,No
+835,2019-10-31,Masculino,26,3499,39,Bogotá,Institucional,No
+836,2019-11-01,Masculino,47,3534,39,Bolívar,Institucional,No
+837,2019-11-01,Femenino,29,2832,36,Valle del Cauca,Institucional,No
+838,2019-11-01,Masculino,23,3240,37,Antioquia,Institucional,No
+839,2019-11-02,Femenino,25,3428,40,Cundinamarca,Institucional,No
+840,2019-11-02,Femenino,34,3927,39,Bogotá,Institucional,No
+841,2019-11-03,Masculino,28,3552,35,Atlántico,Institucional,No
+842,2019-11-03,Femenino,19,3594,38,Cundinamarca,Institucional,No
+843,2019-11-03,Masculino,33,3241,34,Bogotá,Institucional,No
+844,2019-11-04,Femenino,23,3905,38,Bogotá,Institucional,Sí
+845,2019-11-04,Masculino,39,3404,41,Bogotá,Institucional,No
+846,2019-11-04,Masculino,34,2769,36,Bogotá,Institucional,No
+847,2019-11-05,Masculino,25,3901,36,Cundinamarca,Institucional,No
+848,2019-11-05,Femenino,35,3548,39,Bolívar,Institucional,No
+849,2019-11-05,Masculino,28,2978,34,Bogotá,Institucional,No
+850,2019-11-06,Femenino,33,2960,36,Bogotá,Institucional,No
+851,2019-11-06,Masculino,30,3348,39,Cundinamarca,Institucional,No
+852,2019-11-07,Femenino,22,3431,36,Bolívar,Institucional,No
+853,2019-11-07,Masculino,24,3298,37,Antioquia,Institucional,No
+854,2019-11-07,Femenino,34,3355,39,Antioquia,Institucional,No
+855,2019-11-08,Masculino,25,4049,38,Cundinamarca,Institucional,No
+856,2019-11-08,Masculino,25,3735,38,Antioquia,Institucional,No
+857,2019-11-08,Masculino,22,3295,37,Bogotá,Institucional,No
+858,2019-11-09,Masculino,30,3670,38,Atlántico,Institucional,No
+859,2019-11-09,Femenino,40,2683,37,Santander,Institucional,No
+860,2019-11-09,Masculino,21,3398,38,Cundinamarca,Institucional,No
+861,2019-11-10,Femenino,28,4104,37,Atlántico,Institucional,No
+862,2019-11-10,Masculino,36,3090,37,Santander,Institucional,No
+863,2019-11-11,Femenino,27,2776,36,Antioquia,Institucional,No
+864,2019-11-11,Masculino,30,2873,37,Valle del Cauca,Institucional,No
+865,2019-11-11,Masculino,21,2655,36,Bogotá,Institucional,No
+866,2019-11-12,Femenino,30,2807,35,Bogotá,Institucional,No
+867,2019-11-12,Masculino,26,3014,38,Santander,Institucional,No
+868,2019-11-12,Masculino,33,2497,38,Bolívar,Institucional,No
+869,2019-11-13,Femenino,35,3207,39,Tolima,Institucional,No
+870,2019-11-13,Femenino,43,3651,37,Santander,Institucional,No
+871,2019-11-13,Masculino,31,2746,38,Bogotá,Institucional,No
+872,2019-11-14,Masculino,29,3959,39,Bogotá,Institucional,No
+873,2019-11-14,Femenino,29,3455,38,Bolívar,Institucional,No
+874,2019-11-15,Masculino,25,3715,36,Cundinamarca,Institucional,No
+875,2019-11-15,Masculino,30,2871,38,Santander,Institucional,No
+876,2019-11-15,Masculino,26,3627,38,Atlántico,Institucional,No
+877,2019-11-16,Femenino,29,2654,38,Atlántico,Institucional,No
+878,2019-11-16,Femenino,35,3645,33,Bolívar,Institucional,No
+879,2019-11-16,Masculino,21,3285,38,Bogotá,Institucional,No
+880,2019-11-17,Masculino,34,3476,42,Atlántico,Institucional,No
+881,2019-11-17,Masculino,35,2612,37,Bolívar,Institucional,No
+882,2019-11-18,Femenino,27,2752,36,Antioquia,Institucional,No
+883,2019-11-18,Masculino,15,3498,38,Santander,Institucional,No
+884,2019-11-18,Masculino,24,2725,38,Antioquia,Institucional,No
+885,2019-11-19,Femenino,35,3431,40,Tolima,Institucional,No
+886,2019-11-19,Masculino,27,2516,35,Bogotá,Institucional,No
+887,2019-11-19,Femenino,22,3624,39,Cundinamarca,Institucional,No
+888,2019-11-20,Masculino,24,2583,39,Bogotá,Institucional,Sí
+889,2019-11-20,Masculino,33,3476,37,Atlántico,Institucional,No
+890,2019-11-20,Masculino,31,3512,38,Bogotá,Institucional,No
+891,2019-11-21,Femenino,26,2851,40,Antioquia,Institucional,No
+892,2019-11-21,Femenino,25,3491,39,Valle del Cauca,Institucional,No
+893,2019-11-22,Femenino,25,3330,35,Tolima,Institucional,No
+894,2019-11-22,Masculino,22,2930,39,Antioquia,Institucional,No
+895,2019-11-22,Femenino,37,2695,37,Bogotá,Institucional,No
+896,2019-11-23,Masculino,26,2218,38,Atlántico,Institucional,No
+897,2019-11-23,Masculino,35,3374,38,Cundinamarca,Institucional,No
+898,2019-11-23,Femenino,37,2417,37,Tolima,Institucional,No
+899,2019-11-24,Masculino,33,3247,40,Bogotá,Institucional,No
+900,2019-11-24,Masculino,25,3068,37,Santander,Institucional,No
+901,2019-11-24,Masculino,30,3539,35,Antioquia,Institucional,No
+902,2019-11-25,Masculino,27,3048,37,Bogotá,Institucional,No
+903,2019-11-25,Masculino,22,3035,38,Santander,Institucional,No
+904,2019-11-26,Femenino,29,3565,40,Cundinamarca,Institucional,No
+905,2019-11-26,Masculino,20,3367,39,Atlántico,Institucional,No
+906,2019-11-26,Femenino,35,3358,36,Antioquia,Institucional,No
+907,2019-11-27,Femenino,25,3434,42,Valle del Cauca,Institucional,No
+908,2019-11-27,Masculino,29,2432,38,Valle del Cauca,Institucional,No
+909,2019-11-27,Masculino,29,3578,40,Tolima,Institucional,No
+910,2019-11-28,Masculino,26,3506,37,Antioquia,Institucional,No
+911,2019-11-28,Femenino,31,2691,39,Antioquia,Institucional,Sí
+912,2019-11-28,Masculino,25,3077,39,Valle del Cauca,Institucional,No
+913,2019-11-29,Femenino,33,3180,40,Cundinamarca,Institucional,No
+914,2019-11-29,Masculino,19,3132,40,Antioquia,Institucional,No
+915,2019-11-30,Femenino,28,3366,39,Tolima,Institucional,No
+916,2019-11-30,Masculino,39,3915,37,Antioquia,Institucional,No
+917,2019-11-30,Masculino,21,3740,36,Bolívar,Institucional,No
+918,2019-12-01,Femenino,23,2543,38,Bogotá,Institucional,No
+919,2019-12-01,Femenino,31,3511,39,Santander,Institucional,No
+920,2019-12-01,Masculino,29,3864,37,Tolima,Institucional,No
+921,2019-12-02,Femenino,30,3393,40,Bogotá,Institucional,No
+922,2019-12-02,Masculino,30,3745,40,Tolima,Institucional,No
+923,2019-12-02,Femenino,31,4206,36,Valle del Cauca,Institucional,No
+924,2019-12-03,Femenino,34,3711,36,Tolima,Institucional,No
+925,2019-12-03,Masculino,30,3324,37,Santander,Institucional,No
+926,2019-12-04,Masculino,26,3722,38,Antioquia,Institucional,Sí
+927,2019-12-04,Masculino,32,3272,36,Bogotá,Institucional,No
+928,2019-12-04,Femenino,39,3211,40,Antioquia,Institucional,No
+929,2019-12-05,Femenino,27,3024,38,Bogotá,Institucional,No
+930,2019-12-05,Masculino,22,3981,38,Bogotá,Institucional,Sí
+931,2019-12-05,Masculino,34,2790,35,Bogotá,Institucional,No
+932,2019-12-06,Femenino,27,3966,35,Valle del Cauca,Institucional,No
+933,2019-12-06,Femenino,14,3449,38,Atlántico,Institucional,No
+934,2019-12-06,Femenino,33,2500,33,Bogotá,Institucional,No
+935,2019-12-07,Masculino,24,3383,40,Bogotá,Institucional,No
+936,2019-12-07,Masculino,27,2149,37,Santander,Institucional,No
+937,2019-12-08,Masculino,29,3512,42,Bogotá,Institucional,No
+938,2019-12-08,Femenino,29,3642,42,Bogotá,Institucional,No
+939,2019-12-08,Masculino,32,2903,37,Bogotá,Domiciliario,No
+940,2019-12-09,Femenino,25,3261,37,Tolima,Institucional,No
+941,2019-12-09,Masculino,31,4177,39,Bolívar,Institucional,No
+942,2019-12-09,Femenino,26,2947,41,Valle del Cauca,Institucional,No
+943,2019-12-10,Femenino,32,2670,34,Santander,Institucional,No
+944,2019-12-10,Femenino,31,3940,34,Cundinamarca,Institucional,No
+945,2019-12-10,Masculino,22,4181,36,Santander,Institucional,No
+946,2019-12-11,Masculino,34,3201,39,Santander,Institucional,No
+947,2019-12-11,Masculino,24,3705,38,Santander,Institucional,No
+948,2019-12-12,Femenino,32,3870,40,Antioquia,Institucional,No
+949,2019-12-12,Femenino,30,2828,35,Bogotá,Institucional,No
+950,2019-12-12,Femenino,39,2957,33,Valle del Cauca,Institucional,No
+951,2019-12-13,Femenino,26,3815,39,Bolívar,Institucional,No
+952,2019-12-13,Femenino,25,4042,36,Cundinamarca,Institucional,No
+953,2019-12-13,Masculino,27,3481,33,Bolívar,Institucional,No
+954,2019-12-14,Femenino,26,2760,38,Tolima,Institucional,No
+955,2019-12-14,Masculino,32,4193,39,Bogotá,Institucional,No
+956,2019-12-14,Masculino,18,2934,37,Santander,Domiciliario,No
+957,2019-12-15,Femenino,21,3032,37,Santander,Institucional,No
+958,2019-12-15,Masculino,21,3371,37,Tolima,Institucional,No
+959,2019-12-16,Masculino,33,3977,37,Tolima,Domiciliario,No
+960,2019-12-16,Femenino,38,3626,35,Santander,Institucional,No
+961,2019-12-16,Masculino,27,3407,36,Antioquia,Institucional,No
+962,2019-12-17,Femenino,26,3431,39,Atlántico,Institucional,No
+963,2019-12-17,Masculino,28,3221,38,Bogotá,Institucional,No
+964,2019-12-17,Masculino,34,3479,38,Atlántico,Institucional,No
+965,2019-12-18,Masculino,22,1935,36,Tolima,Institucional,No
+966,2019-12-18,Masculino,29,3051,37,Valle del Cauca,Institucional,No
+967,2019-12-18,Femenino,33,3320,33,Santander,Institucional,No
+968,2019-12-19,Masculino,31,2624,38,Valle del Cauca,Institucional,No
+969,2019-12-19,Femenino,29,3393,40,Valle del Cauca,Domiciliario,No
+970,2019-12-20,Masculino,34,3097,35,Antioquia,Institucional,No
+971,2019-12-20,Femenino,13,4077,36,Atlántico,Institucional,No
+972,2019-12-20,Femenino,32,3986,38,Tolima,Institucional,No
+973,2019-12-21,Femenino,24,2967,40,Tolima,Institucional,No
+974,2019-12-21,Masculino,17,3124,37,Bogotá,Institucional,No
+975,2019-12-21,Masculino,31,3163,36,Bolívar,Institucional,No
+976,2019-12-22,Masculino,36,2974,34,Atlántico,Institucional,No
+977,2019-12-22,Femenino,27,3297,38,Antioquia,Domiciliario,No
+978,2019-12-22,Masculino,33,2820,42,Bogotá,Institucional,No
+979,2019-12-23,Masculino,37,2634,38,Antioquia,Institucional,No
+980,2019-12-23,Femenino,35,3511,37,Tolima,Institucional,No
+981,2019-12-24,Masculino,37,3514,38,Santander,Institucional,No
+982,2019-12-24,Femenino,32,2797,37,Atlántico,Institucional,No
+983,2019-12-24,Masculino,28,3647,36,Antioquia,Institucional,No
+984,2019-12-25,Masculino,18,2884,39,Atlántico,Institucional,No
+985,2019-12-25,Femenino,26,3326,38,Bogotá,Institucional,No
+986,2019-12-25,Masculino,22,3610,38,Valle del Cauca,Institucional,No
+987,2019-12-26,Femenino,41,3183,36,Santander,Institucional,No
+988,2019-12-26,Masculino,26,3427,40,Bogotá,Institucional,No
+989,2019-12-26,Masculino,28,2941,39,Bolívar,Domiciliario,No
+990,2019-12-27,Femenino,31,3101,36,Antioquia,Institucional,No
+991,2019-12-27,Femenino,28,3097,40,Santander,Institucional,No
+992,2019-12-28,Femenino,38,2826,37,Valle del Cauca,Institucional,No
+993,2019-12-28,Masculino,24,3111,36,Cundinamarca,Institucional,No
+994,2019-12-28,Femenino,29,2425,36,Bogotá,Institucional,No
+995,2019-12-29,Masculino,23,2954,34,Bogotá,Institucional,No
+996,2019-12-29,Masculino,20,3057,38,Tolima,Institucional,No
+997,2019-12-29,Femenino,24,3071,34,Antioquia,Institucional,No
+998,2019-12-30,Masculino,27,3079,35,Bolívar,Institucional,No
+999,2019-12-30,Femenino,25,3169,33,Tolima,Institucional,No
+1000,2019-12-31,Masculino,23,3439,37,Antioquia,Institucional,No
